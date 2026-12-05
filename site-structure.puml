@@ -1,0 +1,43 @@
+@startuml
+title Personal Website - Component Structure
+skinparam componentStyle rectangle
+actor Visitor
+
+node "InfinityFree hosting (HTTPS)" {
+  component "index.html\n(language chooser, English default,\nvisible links to all versions)" as Root
+  package "Language pages" {
+    component "en/index.html\nlang=en" as EN
+    component "ru/index.html\nlang=ru" as RU
+    component "kk/index.html\nlang=kk" as KK
+  }
+  package "Shared assets" {
+    component "assets/css/styles.css" as CSS
+    component "assets/js/lang-switch.js\n(optional enhancement)" as JS
+  }
+}
+
+package "Repository documentation (not part of the public pages)" {
+  component "README.md" as README
+  component "AGENTS.md" as AGENTS
+  component "docs/content-inventory.md" as INV
+  component "docs/diagrams/*" as DIA
+}
+
+Visitor --> Root : opens site
+Root --> EN : link (default)
+Root --> RU : link
+Root --> KK : link
+EN <--> RU : language links\n(same section ID)
+RU <--> KK
+KK <--> EN
+EN ..> CSS : <link>
+RU ..> CSS : <link>
+KK ..> CSS : <link>
+Root ..> CSS : <link>
+EN ..> JS : <script defer>
+RU ..> JS : <script defer>
+KK ..> JS : <script defer>
+README ..> EN : explains
+AGENTS ..> CSS : conventions
+INV ..> KK : text source and review status
+@enduml

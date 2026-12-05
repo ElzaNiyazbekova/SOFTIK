@@ -1,0 +1,30 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant S as Server (HTTPS)
+    participant P as Page /en/
+    participant JS as lang-switch.js
+
+    V->>B: Open /en/#education (deep link)
+    B->>S: GET /en/index.html
+    S-->>B: HTML (lang="en", English title)
+    B->>S: GET /assets/css/styles.css
+    S-->>B: Shared stylesheet
+    B->>S: GET /assets/js/lang-switch.js
+    S-->>B: Script
+    B->>P: Render page, scroll to #education
+    P->>JS: Script runs (deferred)
+    JS->>P: Read hash, set language links to ../kk/#education, ../ru/#education, ../en/#education
+    V->>P: Scroll or click a nav link (e.g. #project)
+    P->>JS: scroll / hashchange event
+    JS->>P: Update language links to #project
+    V->>P: Select "Қазақша" (click, or Tab + Enter)
+    P->>B: Follow ../kk/#project
+    B->>S: GET /kk/index.html
+    S-->>B: HTML (lang="kk", Kazakh title)
+    B->>S: GET /assets/css/styles.css
+    S-->>B: Stylesheet (usually from cache)
+    B->>S: GET /assets/js/lang-switch.js
+    S-->>B: Script (usually from cache)
+    B-->>V: Kazakh Project section, "Қазақша" marked current
+    Note over P,JS: Without JavaScript, links keep their static "#home" targets
