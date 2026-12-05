@@ -1,41 +1,52 @@
 # Content inventory
 
-Status as of the first prototype. "Public" = published on the site. Privacy classes: **public** (shown), **private** (never in site or repo), **omitted** (not supplied, so not used).
+The homepage starts with a CSS sailing ship. The portrait and introduction sit between the ship and the treasure map. "Public" = shown on the site. Privacy classes: **public** (shown), **private** (never in site or repo), **omitted** (not supplied, so not used).
 
 ## Review flags (author must verify)
 
 1. **ADS** is kept as an abbreviation in all languages. The official English title is unconfirmed.
 2. **Computer Networks** is shown as "Computer Networks / Компьютерные сети" (RU) and "Computer Networks / Компьютерлік желілер" (KK). The Russian and Kazakh names are my translations, not confirmed official course titles.
 3. **Major name** "Information Systems" is translated as «Информационные системы» and «Ақпараттық жүйелер». Not confirmed against KBTU's official names.
-4. **KBTU** is kept as the Latin abbreviation in every language. No expansion or Cyrillic form is used until confirmed.
-5. **Lyceum No. 39** is written as "Лицей № 39" (RU) and "№39 лицей" (KK). No city or school type was supplied, so none is added.
-6. **Name "Elza"** is kept in Latin script in all versions. Confirm whether Russian/Kazakh versions should use Cyrillic spelling.
-7. **Russian and Kazakh texts** are drafts written by Claude and have **not** been reviewed by a fluent speaker. Gendered wording was avoided where possible (for example "Я учусь…", "До университета — Лицей № 39").
-8. **Project section** lists only implemented features. Deployment (HTTPS, InfinityFree) and test results are marked as pending in all three languages. Update `pend` text when verified.
-9. `hreflang` alternate `<link>` tags are not added yet because the final absolute URL is unknown.
+4. **KBTU** is kept as the Latin abbreviation in every language.
+5. **Lyceum No. 39** is written as "Лицей № 39" (RU) and "№39 лицей" (KK). No city or school type is added.
+6. **Name "Elza"** is kept in Latin script in all versions. Confirm whether the RU/KK versions should use a Cyrillic spelling.
+7. **Russian and Kazakh texts** are drafts written by Claude and are **not** reviewed by a fluent speaker. This includes map labels, portrait and travel-photo alt text, and the tea caption.
+8. **Portrait and album photos:** owner-provided images are used on the site at the author's request. Alt text and the tea caption are listed below.
+9. **Project section** lists only implemented features. Deployment (HTTPS, InfinityFree) and test results stay pending until verified.
+10. `hreflang` alternate `<link>` tags are not added because the final absolute URL is unknown.
 
 ## Privacy and ethics assessment
 
 | Item | Class | Notes |
 |---|---|---|
 | Display name "Elza" | public | Author-chosen. |
-| Email elzaniazbekova@gmail.com | public | Only public contact. Appears once per language page, as a `mailto:` link. Expect possible spam. |
+| Email elzaniazbekova@gmail.com | public | Only public contact. Appears once per language page as a `mailto:` link. |
 | KBTU, third year, Information Systems, Lyceum No. 39 | public | Supplied by the author. |
 | ADS, Computer Networks, 5-year English course | public | Supplied by the author. No grades or course details. |
 | Reading, knitting, ML career goal, travel | public | Supplied by the author. |
-| Home address, phone number, grades, documents, credentials | omitted / private | Not supplied. Must never be added to the site or repository. |
-| Photos or third-party personal information | omitted | None used. Require written permission before use. |
-| Visitor data | n/a | Site has no forms, accounts, cookies, analytics or browser storage. The hosting provider may keep standard server logs; the privacy statement says so. |
-| Claims | | No achievements, affiliations or results were invented. Project skills list is limited to what the code contains. |
+| Travel and childhood photos | public | Three owner-provided photos in each album. |
+| Portrait photo | public | Owner-provided image added at their request; no location metadata detected. |
+| Home address, phone number, grades, documents, credentials | omitted / private | Never add to the site or repository. |
+| Visitor data | n/a | No forms, accounts, cookies, analytics or browser storage. The hosting provider may keep standard server logs; the privacy statement says so. |
+| Claims | | No achievements, affiliations or results invented. |
 
-## Reused assets
+## Reused assets and inspiration
 
-| Asset | Source | License | Permission |
-|---|---|---|---|
-| Images | none | n/a | n/a |
-| Fonts | none (system font stack: system-ui, Segoe UI, Roboto, Helvetica Neue, Arial) | n/a | n/a |
-| Third-party scripts / CSS | none | n/a | n/a |
-| Stitch-pattern header band | original CSS gradients in `styles.css` | author's work | n/a |
+| Asset | Source | License / permission |
+|---|---|---|
+| Portrait photo | `photos/IMAGE 2026-12-05 20_22_26.jpg`, copied to `assets/img/portrait.jpg` | Supplied by the site owner and explicitly approved for use on the site. |
+| Travel photo — statue among trees | `photos/IMAGE 2026-12-05 21_13_07.jpg`, copied to `assets/img/travel-statue.jpg` | Supplied by the site owner and explicitly approved for use on the site. |
+| Travel photo — sea and boats | `photos/IMAGE 2026-12-05 20_22_24.jpg`, copied to `assets/img/travel-coast.jpg` | Supplied by the site owner and explicitly approved for use on the site. |
+| Travel photo — tea | `photos/IMAGE 2026-12-05 20_22_17.jpg`, copied to `assets/img/travel-tea.jpg` | Supplied by the site owner and explicitly approved for use on the site. |
+| Childhood photo 1 | `photos/IMAGE 2026-12-05 21_13_05.jpg`, copied to `assets/img/childhood-1.jpg` | Supplied by the site owner and explicitly approved for use on the site. |
+| Childhood photo 2 | `photos/IMAGE 2026-12-05 20_23_04.jpg`, copied to `assets/img/childhood-2.jpg` | Supplied by the site owner and explicitly approved for use on the site. |
+| Childhood photo 3 | `photos/IMAGE 2026-12-05 20_22_19.jpg`, copied to `assets/img/childhood-3.jpg` | Supplied by the site owner and explicitly approved for use on the site. |
+| Fonts | none (system font stack) | n/a |
+| React and ReactDOM 18.3.1 | Official npm packages, production UMD files in `assets/js/vendor/` | MIT. License files are included alongside the scripts. |
+| Pastel ship, waves, shark, mermaid, fish, portrait frame, site map and album frames | Original CSS in `assets/css/styles.css`, written for this site | Author's work |
+| Pastel hero reference | [Pinterest sailing animation](https://in.pinterest.com/pin/10836855348054486/) | Visual reference only. The ship and sea are original CSS shapes. |
+| Treasure map reference | [Pinterest treasure map](https://www.pinterest.com/pin/740771838760055840/) | Visual reference only. The island shapes, trail and compass are original CSS. |
+| Gallery animation references | User-supplied screenshot and [Library animation](https://www.pinterest.com/pin/931189660502246084/) and [journal page animation](https://www.pinterest.com/pin/581457001936223935/) | Visual references. The site contains original CSS and embeds no reference media. |
 
 ## Text inventory (English / Russian / Kazakh)
 
@@ -44,31 +55,47 @@ Status as of the first prototype. "Public" = published on the site. Privacy clas
 | Page title | Elza — Personal website | Elza — личный сайт | Elza — жеке веб-сайт | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Meta description | Personal website of Elza: education at KBTU (third year, Information Systems), completed courses, interests, project and future plans. | Личный сайт Elza: образование в KBTU (третий курс, «Информационные системы»), пройденные курсы, интересы, проект и планы на будущее. | Elza-ның жеке веб-сайты: KBTU-дағы білімі (3-курс, «Ақпараттық жүйелер»), өткен курстар, қызығушылықтар, жоба және болашақ жоспарлар. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Skip link | Skip to main content | Перейти к основному содержимому | Негізгі мазмұнға өту | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Main nav label | Main navigation | Основная навигация | Негізгі навигация | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Language nav label | Language | Язык | Тіл | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Map nav label | Site map | Карта сайта | Сайт картасы | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Catalog heading | Explore the site | Разделы сайта | Сайт бөлімдері | Public | RU/KK: draft, NOT reviewed |
+| Catalog preview: Education | KBTU · Information Systems · Third year | KBTU · Информационные системы · Третий курс | KBTU · Ақпараттық жүйелер · Үшінші курс | Public | RU/KK: draft, NOT reviewed |
+| Catalog preview: Courses | ADS, Computer Networks and English | ADS, компьютерные сети и английский язык | ADS, компьютерлік желілер және ағылшын тілі | Public | RU/KK: draft, NOT reviewed |
+| Catalog preview: Interests | Travel and childhood photo albums | Фотоальбомы путешествий и детства | Саяхат пен балалық шақ фотоальбомдары | Public | RU/KK: draft, NOT reviewed |
+| Map summary: Projects | Tourism IS, SOFTIK, HypeDecoder | Tourism IS, SOFTIK, HypeDecoder | Tourism IS, SOFTIK, HypeDecoder | Public | Repository and project names |
+| Catalog preview: Plans | Machine learning and travel | Машинное обучение и путешествия | Машиналық оқыту және саяхат | Public | RU/KK: draft, NOT reviewed |
+| Catalog preview: Contact | Email and privacy information | Электронная почта и конфиденциальность | Электрондық пошта және құпиялылық | Public | RU/KK: draft, NOT reviewed |
+| Portrait alt text | Portrait of Elza | Портрет Elza | Elza портреті | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Home label | Home | Главная | Басты бет | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Home introduction | Hi, I'm Elza. I'm a third-year Information Systems student at KBTU. I'm interested in machine learning and travel, and I enjoy reading books and knitting. | Привет, я Elza. Я учусь на третьем курсе специальности «Информационные системы» в KBTU. Меня интересуют машинное обучение и путешествия, а ещё я люблю читать книги и вязать. | Сәлем, мен Elza. Мен KBTU-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Мені машиналық оқыту мен саяхат қызықтырады, сондай-ақ кітап оқығанды және тоқығанды жақсы көремін. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Interests | I enjoy reading books and knitting. | Я люблю читать книги и вязать. | Мен кітап оқығанды және тоқығанды жақсы көремін. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project intro | This website is my featured project, built as coursework for Software Engineering (TSIS #01). What it does today: | Этот сайт — мой основной проект, созданный как учебная работа по курсу Software Engineering (TSIS #01). Что он умеет сейчас: | Бұл сайт — менің басты жобам, Software Engineering пәні (TSIS #01) бойынша оқу жұмысы ретінде жасалған. Қазір ол мынаны істей алады: | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project skills | Skills shown: HTML, CSS, a little JavaScript, responsive layout, accessible design and multilingual content. | Что показывает сайт: HTML, CSS, немного JavaScript, адаптивную вёрстку, доступный дизайн и многоязычный контент. | Сайт көрсететін дағдылар: HTML, CSS, аздап JavaScript, адаптивті макет, қолжетімді дизайн және көптілді мазмұн. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project pending note | Publishing over HTTPS and test results will be added once they are verified. | Публикация по HTTPS и результаты тестирования будут добавлены после проверки. | HTTPS арқылы жариялау және тестілеу нәтижелері тексерілгеннен кейін қосылады. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Future plans | I would like to work as a machine learning engineer and travel the world. | Я хочу работать инженером по машинному обучению и путешествовать по миру. | Мен машиналық оқыту инженері болып жұмыс істегім және әлемді аралағым келеді. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Hero heading | My route | Мой маршрут | Менің бағытым | Public | RU/KK: draft, NOT reviewed |
+| Hero link | Get to know me | Обо мне | Өзім туралы | Public | RU/KK: draft, NOT reviewed |
+| Home introduction | I’m a third-year Information Systems student at KBTU. Here I share my university projects, photo albums and plans for what comes next. | Я учусь на третьем курсе KBTU по специальности «Информационные системы». Здесь я собрала учебные проекты, фотоальбомы и планы на будущее. | Мен KBTU-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Бұл сайтта оқу жобаларымды, фотоальбомдарымды және болашақ жоспарларымды жинадым. | Public | RU/KK: draft, NOT reviewed |
+| Interests | Here are three photos from my travels and three photos from my childhood. | Здесь три фотографии из путешествий и три фотографии из детства. | Бұл жерде саяхаттарымнан және балалық шағымнан үш-үштен фото бар. | Public | RU/KK: draft, NOT reviewed |
+| Travel photo 1 alt text | A statue framed by tropical trees | Статуя среди тропических деревьев | Тропикалық ағаштардың арасындағы мүсін | Public | RU/KK: draft, NOT reviewed |
+| Travel photo 2 alt text | A view of the sea with boats | Вид на море с лодками | Қайықтары бар теңіз көрінісі | Public | RU/KK: draft, NOT reviewed |
+| Travel photo 3 alt text | Two cups of tea | Две чашки чая | Екі кесе шай | Public | RU/KK: draft, NOT reviewed |
+| Travel photo 3 caption | Tea party in the homeland of tea | Чаепитие на родине чая | Шайдың отанында шай ішу | Public | RU/KK: draft, NOT reviewed |
+| Childhood photo alt text 1 | Childhood photo 1 | Фотография из детства 1 | Балалық шақтағы фото 1 | Public | RU/KK: draft, NOT reviewed |
+| Childhood photo alt text 2 | Childhood photo 2 | Фотография из детства 2 | Балалық шақтағы фото 2 | Public | RU/KK: draft, NOT reviewed |
+| Childhood photo alt text 3 | Childhood photo 3 | Фотография из детства 3 | Балалық шақтағы фото 3 | Public | RU/KK: draft, NOT reviewed |
+| Future plans | I want to work as a machine learning engineer and build on what I’ve learned at university. I also want to travel, discover new places and share some of those moments in my travel album. | Хочу стать инженером по машинному обучению и применять то, чему учусь в университете. Ещё я хочу путешествовать, открывать новые места и делиться снимками из поездок в своём альбоме. | Машиналық оқыту инженері болып, университетте үйренгенімді тәжірибеде қолданғым келеді. Сондай-ақ саяхаттап, жаңа жерлерді көріп, сапарларымның суреттерін альбомымда бөліскім келеді. | Public | RU/KK: draft, NOT reviewed |
 | Email label | Email: | Электронная почта: | Электрондық пошта: | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Privacy statement | This site has no forms, accounts, cookies or analytics, and it stores nothing in your browser. My email address is the only public contact. If you write to me, I will see your address and message. The hosting provider may keep standard server logs. | На сайте нет форм, учётных записей, файлов cookie и аналитики, и он ничего не сохраняет в вашем браузере. Мой адрес электронной почты — единственный публичный контакт. Если вы мне напишете, я увижу ваш адрес и сообщение. Хостинг-провайдер может вести стандартные журналы сервера. | Сайтта формалар, тіркелгілер, cookie-файлдар және аналитика жоқ, ол браузеріңізде ештеңе сақтамайды. Менің электрондық пошта мекенжайым — жалғыз жария байланыс. Маған жазсаңыз, мен сіздің мекенжайыңызды және хатыңызды көремін. Хостинг провайдері стандартты сервер журналдарын жүргізуі мүмкін. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Nav/heading 1 | Education | Образование | Білім | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Nav/heading 2 | Completed Courses | Пройденные курсы | Өткен курстар | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Nav/heading 3 | Interests | Интересы | Қызығушылықтар | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Nav/heading 4 | Project | Проект | Жоба | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Nav/heading 5 | Future Plans | Планы на будущее | Болашақ жоспарлар | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Nav/heading 6 | Contact | Контакты | Байланыс | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Nav/heading + map room 1 | Education | Образование | Білім | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Nav/heading + map room 2 | Completed Courses | Пройденные курсы | Өткен курстар | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Nav/heading + map room 3 | Interests | Интересы | Қызығушылықтар | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Nav/heading + map room 4 | Projects | Проекты | Жобалар | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Nav/heading + map room 5 | Future Plans | Планы на будущее | Болашақ жоспарлар | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+| Nav/heading + map room 6 | Contact | Контакты | Байланыс | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Education line 1 | I am a third-year Information Systems student at KBTU. | Я учусь на третьем курсе в KBTU, специальность — «Информационные системы». | Мен KBTU-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Education line 2 | Before university, I attended Lyceum No. 39. | До университета — Лицей № 39. | Университетке дейін №39 лицейде оқыдым. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
 | Course 1 | ADS (university course) | ADS (курс университета) | ADS (университет курсы) | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed; official names unconfirmed |
 | Course 2 | Computer Networks (university course) | Computer Networks / Компьютерные сети (курс университета) | Computer Networks / Компьютерлік желілер (университет курсы) | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed; official names unconfirmed |
 | Course 3 | English language course (five years) | Курс английского языка (пять лет) | Ағылшын тілі курсы (бес жыл) | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed; official names unconfirmed |
-| Project feature 1 | Three versions of the site in Kazakh, Russian and English, with the same sections in the same order. | Три версии сайта на казахском, русском и английском языках с одинаковыми разделами в одинаковом порядке. | Қазақ, орыс және ағылшын тілдеріндегі үш нұсқа: бөлімдері бірдей, реті де бірдей. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project feature 2 | Navigation links that jump to each section of the page. | Ссылки навигации, ведущие к каждому разделу страницы. | Беттің әр бөліміне апаратын навигация сілтемелері. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project feature 3 | A language selector in the header. With JavaScript on, it opens the same section in the other language; without JavaScript, it opens the Home section. | Переключатель языка в шапке: при включённом JavaScript он открывает тот же раздел на другом языке, без JavaScript — раздел «Главная». | Тақырыптағы тіл таңдау құралы: JavaScript қосулы болса, басқа тілде сол бөлімді ашады, өшірулі болса — «Басты бет» бөлімін ашады. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project feature 4 | One shared stylesheet, system fonts and no images. | Одна общая таблица стилей, системные шрифты и никаких изображений. | Бір ортақ стиль файлы, жүйелік қаріптер және суреттердің болмауы. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project feature 5 | A visible focus outline for keyboard use, and a skip link. | Заметная рамка фокуса для работы с клавиатуры и ссылка для быстрого перехода к содержимому. | Пернетақтамен жұмыс істеуге арналған көрінетін фокус жиегі және мазмұнға тез өту сілтемесі. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
-| Project feature 6 | No cookies, tracking scripts or forms. | Нет файлов cookie, скриптов отслеживания и форм. | Cookie-файлдар, бақылау скрипттері және формалар жоқ. | Public | EN: author-supplied facts. RU/KK: draft, NOT reviewed |
+
+## Project portfolio sources
+
+The Projects section highlights Tourism IS, SOFTIK and HypeDecoder. Tourism IS credits Elza’s contribution as listed in its README. SOFTIK describes the local site. The HypeDecoder description reflects its repository structure.
+
+- A team project for finding and booking guided tours in Kazakhstan. My contribution covered the relational schema, SQL constraints, booking data dictionary, ER diagram, review eligibility rules and audit log pagination. [Tourism IS](https://github.com/ElzaNiyazbekova/Tourism_IS)
+- Elza built this personal portfolio for Software Engineering (TSIS #01) to collect projects, plans and photo albums. Its islands open the sections, and the site is available in English, Russian and Kazakh. [SOFTIK](https://github.com/ElzaNiyazbekova/SOFTIK)
+- An ML project scaffold with planned stages for data collection, preprocessing, feature engineering, modeling and recommendations. [HypeDecoder](https://github.com/ElzaNiyazbekova/Ml-FINAl)

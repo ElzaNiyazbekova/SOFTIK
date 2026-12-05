@@ -1,0 +1,16 @@
+sequenceDiagram
+ actor V as Visitor
+ participant H as HTML language header
+ participant J as library.js and React
+ participant B as Browser
+ participant S as InfinityFree
+ V->>H: Open Education
+ H->>B: Set #education fragment
+ B->>J: Section changes
+ J->>H: Update alternate language links with #education
+ V->>H: Select another language
+ H->>B: Follow language directory link with fragment
+ B->>S: GET localized directory over HTTPS
+ S-->>B: Return localized index.html
+ B->>S: Request shared CSS, JS and images
+ B-->>V: Open localized Education

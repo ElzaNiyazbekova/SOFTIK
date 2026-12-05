@@ -1,0 +1,21 @@
+@startuml
+actor Visitor
+node "InfinityFree / HTTPS" {
+ component "English root and /en/" as EN
+ component "Russian /ru/" as RU
+ component "Kazakh /kk/" as KK
+ component "Shared CSS" as CSS
+ component "library.js and local React" as JS
+ component "Published photo assets" as IMG
+}
+Visitor --> EN
+Visitor --> RU
+Visitor --> KK
+EN ..> CSS
+RU ..> CSS
+KK ..> CSS
+EN ..> JS
+RU ..> JS
+KK ..> JS
+JS ..> IMG
+@enduml

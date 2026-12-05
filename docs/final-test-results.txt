@@ -1,0 +1,9 @@
+PASS en 360 metadata, layout, CSS, contact, image requests and no uncaught runtime errors
+PASS ru 360 metadata, layout, CSS, contact, image requests and no uncaught runtime errors
+PASS kk 360 metadata, layout, CSS, contact, image requests and no uncaught runtime errors
+PASS en 1280 metadata, layout, CSS, contact, image requests and no uncaught runtime errors
+PASS ru 1280 metadata, layout, CSS, contact, image requests and no uncaught runtime errors
+PASS kk 1280 metadata, layout, CSS, contact, image requests and no uncaught runtime errors
+PASS language and anchor en ru
+PASS language and anchor ru kk
+PASS language and anchor kk en
